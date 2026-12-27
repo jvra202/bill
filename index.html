@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f7f5" />
+  <title>วนบิล — ติดตามค่าสมัครในกลุ่ม</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Maitree:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="system.css" />
+</head>
+<body>
+  <main id="app" aria-live="polite"><div class="boot-state">กำลังเตรียมระบบ…</div></main>
+  <script type="module">
+    if (location.protocol === 'file:') {
+      document.querySelector('#app').innerHTML = `<div class="sys-page" style="max-width:640px"><header class="sys-header"><a class="sys-brand" href="#">วนบิล<i>.</i></a></header><section class="sys-card"><h1 style="font:600 25px/1.5 'Maitree',serif;margin:0 0 8px">ต้องเปิดผ่านเว็บเซิร์ฟเวอร์</h1><p class="sys-muted">การดับเบิลคลิก index.html ทำให้ Chrome บล็อก JavaScript module ด้วย CORS กรุณาเปิด Terminal ในโฟลเดอร์โปรเจกต์ แล้วรันคำสั่งด้านล่าง</p><pre style="overflow:auto;background:#f2f5f2;padding:14px;border-radius:9px;font:13px/1.7 'Bricolage Grotesque',monospace">npm install\nnpm run dev</pre><p class="sys-muted">จากนั้นเปิด URL ที่ Terminal แสดง (ปกติคือ <strong>http://localhost:5173</strong>)</p><p class="sys-note">ก่อนล็อกอินจริง ให้ตั้งค่า `.env.local` และฐานข้อมูลตาม README.md</p></section></div>`;
+    } else {
+      await import('./src/main.js');
+    }
+  </script>
+</body>
+</html>
